@@ -1,0 +1,33 @@
+/* Design tokens. Los componentes usan solo estas variables, nunca hex. */
+:root {
+  --paper: #f4f1ea;        /* fondo: papel de plano */
+  --paper-deep: #e8e3d8;   /* superficies hundidas, campos de formulario */
+  --ink: #1d1f1e;          /* texto principal: grafito */
+  --ink-soft: #55584f;     /* texto secundario, bordes interactivos */
+  --rule: #c9c4b8;         /* líneas decorativas, nunca texto */
+  --annotation: #a8321c;   /* cotas y medidas de los dibujos */
+  --focus: #1f4f8a;        /* anillo de foco */
+
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --measure: 62ch;
+  --tap: 44px;
+
+  --dur-response: 120ms;
+  --dur-reveal: 400ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-response: 80ms;
+    --dur-reveal: 0ms;
+  }
+}

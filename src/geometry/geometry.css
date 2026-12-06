@@ -1,0 +1,17 @@
+.geo-tool { display: grid; gap: var(--space-3); }
+.geo-presets { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.geo-presets button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+.geo-figure { aspect-ratio: 16 / 10; }
+.geo-figure .frame-drawing { width: 100%; height: 100%; }
+.geo-controls { display: grid; gap: var(--space-3); }
+.geo-slider { display: grid; grid-template-columns: 1fr auto; gap: var(--space-1) var(--space-2); align-items: baseline; }
+.geo-slider label { font-weight: 600; }
+.geo-slider output { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--annotation); min-width: 6ch; text-align: right; }
+.geo-slider input { grid-column: 1 / -1; width: 100%; min-height: var(--tap); accent-color: var(--ink); }
+.geo-effects { max-width: var(--measure); padding-left: 1.2em; }
+.geo-effects li { margin-bottom: var(--space-2); }
+.geo-note { color: var(--ink-soft); font-size: 0.9375rem; max-width: var(--measure); }
+@media (min-width: 900px) {
+  .geo-tool { grid-template-columns: 3fr 2fr; }
+  .geo-presets, .geo-effects, .geo-note { grid-column: 1 / -1; }
+}

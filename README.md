@@ -1,16 +1,28 @@
-# React + Vite
+# Mitre
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Web guiada por animación para un taller de cuadros de bici a medida (inventado).
+React + Vite, sin librerías de animación. Proyecto de clase.
 
-Currently, two official plugins are available:
+## Arrancar
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm test        # contraste, progreso, easing, geometría, validación del formulario
+npm run build
+```
+Panel de depuración: **Shift + D** (en desarrollo, o con `?debug` en la URL).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Dónde está cada cosa
+- `BRAND.md`, `MOTION.md`, `DESIGN.md`, `DECISIONS.md`, `ASSETS.md`, `NOTES.md`
+- `src/motion/` — el motor: un bucle rAF, un listener de scroll, un observer,
+  medidas cacheadas, progreso, easing, muelle, movimiento reducido, FLIP, transiciones
+- `src/assembly/` — el cuadro que se monta con el scroll y su despiece estático
+- `src/geometry/` — cálculo de la geometría y la herramienta con controles
+- `api/enquiry.js` — el único endpoint
+- `/lab` y `/lab/thrash` — experimentos de la fase 0
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Honestidad
+- El taller, las personas y las bicis son inventados.
+- No hay fotos todavía: los dibujos se generan con código desde medidas reales.
+- Pendiente: fotos propias, rotación, prerender para leer sin JavaScript,
+  mediciones en móvil lento y las pruebas con personas (fase 9).

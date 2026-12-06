@@ -1,0 +1,7 @@
+.frame-drawing { width: 100%; height: auto; overflow: visible; }
+.fd-wheel { fill: none; stroke: var(--rule); stroke-width: 6; }
+.fd-ground { stroke: var(--rule); stroke-width: 3; }
+.fd-tube { stroke: var(--paint, var(--ink)); stroke-linecap: round; }
+.fd-fork { fill: none; stroke: var(--paint, var(--ink)); stroke-width: 22; stroke-linejoin: round; stroke-linecap: round; }
+.fd-annot line { stroke: var(--annotation); stroke-width: 3; }
+.fd-annot text { fill: var(--annotation); font: 30px var(--font-mono); }

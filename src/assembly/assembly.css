@@ -1,0 +1,42 @@
+.assembly { position: relative; height: 520vh; }
+.assembly-sentinel { position: absolute; left: 0; right: 0; top: -50vh; bottom: -50vh; pointer-events: none; }
+.assembly-stage {
+  position: sticky; top: 0; height: 100vh; height: 100svh;
+  display: grid; grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-2); padding: var(--space-3); overflow: hidden;
+}
+.assembly-stage svg { width: 100%; height: 100%; }
+.asm-text h2 { font-size: 1.1rem; margin: 0 0 var(--space-2); }
+.asm-text ol { margin: 0; padding-left: 1.4em; }
+/* Con JS, en móvil solo se ve el paso activo; sin JS se ven todos. */
+.asm-text li { max-width: var(--measure); margin-bottom: var(--space-2); }
+.js .asm-text li { display: none; }
+.js .asm-text li.is-active { display: list-item; }
+@media (min-width: 900px) {
+  .assembly-stage { grid-template-columns: 3fr 2fr; grid-template-rows: none; align-items: center; }
+  .js .asm-text li { display: list-item; color: var(--ink-soft); }
+  .asm-text li.is-active { color: var(--ink); }
+}
+.asm-plan { stroke: var(--annotation); stroke-width: 3; stroke-dasharray: 1; fill: none; }
+.asm-tube { stroke: var(--ink-soft); stroke-linecap: round; }
+.asm-fork { fill: none; stroke-width: 22; stroke-linecap: round; stroke-linejoin: round; }
+.asm-tack { fill: var(--annotation); }
+.asm-weld { fill: var(--ink); }
+.asm-dims line { stroke: var(--annotation); stroke-width: 3; }
+.asm-dims text, .asm-label { fill: var(--annotation); font: 30px var(--font-mono); }
+.exploded svg { width: 100%; height: auto; max-height: 70vh; }
+.steps-static { max-width: var(--measure); }
+.steps-static li { margin-bottom: var(--space-2); }
+
+.asm-weld-anim { transform-box: fill-box; transform-origin: center; }
+/* Estado inicial del montaje, solo si hay JavaScript. */
+.js .assembly .asm-dims,
+.js .assembly .asm-fork,
+.js .assembly .asm-tube-group,
+.js .assembly .asm-tack,
+.js .assembly [data-paint] { opacity: 0; }
+.js .assembly .asm-plan { stroke-dashoffset: 1; }
+.js .assembly .asm-weld-anim { transform: scale(0); }
+/* Sin JS no hay sección pegada: el cuadro terminado y los pasos debajo. */
+html:not(.js) .assembly { height: auto; }
+html:not(.js) .assembly-stage { position: static; height: auto; }

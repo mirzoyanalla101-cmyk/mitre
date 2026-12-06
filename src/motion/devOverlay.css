@@ -1,0 +1,19 @@
+.dev-overlay {
+  position: fixed;
+  right: var(--space-2);
+  bottom: var(--space-2);
+  z-index: 1000;
+  padding: var(--space-2) var(--space-3);
+  background: var(--ink);
+  color: var(--paper);
+  font: 12px/1.4 var(--font-mono);
+}
+.dev-overlay p { margin: 0; }
+.dev-overlay button {
+  min-height: 0;
+  padding: 0 var(--space-1);
+  font-size: 11px;
+  background: transparent;
+  color: var(--paper);
+  border-color: var(--paper);
+}
