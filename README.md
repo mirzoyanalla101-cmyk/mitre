@@ -26,3 +26,22 @@ Panel de depuración: **Shift + D** (en desarrollo, o con `?debug` en la URL).
 - No hay fotos todavía: los dibujos se generan con código desde medidas reales.
 - Pendiente: fotos propias, rotación, prerender para leer sin JavaScript,
   mediciones en móvil lento y las pruebas con personas (fase 9).
+
+## Pruebas finales (fase 9) — rellenar
+| Prueba | Fecha | Quién / dispositivo | Resultado | Qué no arreglé |
+| ------ | ----- | ------------------- | --------- | -------------- |
+| Móvil lento: alguien recorre toda la web; apunto cada tirón y dónde | | | | |
+| Explicación: tras /proceso, ¿sabe contar cómo se hace un cuadro? | | | | |
+| Movimiento reducido: ¿qué echa de menos alguien que solo ve esa versión? | | | | |
+| Diez segundos (5 personas): ¿qué es esto y qué quería que hicieras? | | | | |
+
+## Mediciones (fase 9) — rellenar
+| Medida | Objetivo | Resultado |
+| ------ | -------- | --------- |
+| Peor fotograma del montaje en el móvil lento (Shift + D) | ≤ 20 ms | |
+| LCP en móvil (Lighthouse, Slow 4G) | ≤ 2,5 s | |
+| CLS | < 0,01 | |
+| INP | < 100 ms | |
+| JavaScript comprimido | ≤ 120 KB | 92,9 KB |
+| Accesibilidad (Lighthouse) | 100 | |
+| Memoria tras 5 minutos de uso | plana | |
